@@ -1,0 +1,9 @@
+Put Gravity Defied .mrg level packs in this folder.
+
+They will appear in the game under the "Mods" menu.
+
+Where to download tracks:
+  https://gdmod.ru/tracks
+  https://gdtr.net/levels/
+
+(These are third-party community sites, not affiliated with this port.)
